@@ -10,12 +10,12 @@
 ## 3. JDBC Architecture ?
 
 ### JDBC Architecture having `4` main components :-
-  - `Java Application` which contains business Logic.
-  - `JDBC Api` which conatins interfaces and classes.
-  - `JDBC Driver` which converts JDBC calls into  specific DB calls.
-  - `DATABASE` which is used to store the data.
+  - `Java Application` <I>which contains business Logic.</I>
+  - `JDBC Api` <I>which contains interfaces and classes.</I>
+  - `JDBC Driver` <I>which converts JDBC calls into  specific DB calls.</I>
+  - `DATABASE`<I> which is used to store the data.</I>
 
-The java application communiacte with  th Database through JDBC Driver.  
+The java application communiacte with the Database through JDBC Driver.  
 
 ## 4. What are the types of JDBC Driver?
 
@@ -28,3 +28,30 @@ The java application communiacte with  th Database through JDBC Driver.
 ##  5. Why we are using JAVA Driver ?
 
 - Java Driver is platform independent which provides better performance and It doesn't required any external native Libaries. 
+
+## 6. What is Driver Manager ?
+
+- Driver Manager is a class, that manages `JDBC` driver.
+- It establishes the connection between Java Application and Database.
+
+## 7. What is connection ?
+
+- Connection represents an active session between java `Application` and `Database`.
+- It allows SQL statements to be executed.
+
+## 8. What is Statement ? 
+
+- Statement is used it to execute static SQL queries without parameters.
+- It is simple to use but, less secure and slow-over compare to prepared statement.
+
+## 9. What is prepared Statement?
+
+- prepared Statement is a sub interface of statement interface, which is used it to execute `parameterized SQL` queries. 
+- It improves performance and enhance the security.
+
+## 10. DIFF between statement and prepared Statement ?
+
+| <B>Statement</B> | <B>Prepared Statement</B> |
+| ---------------------- | ---------------- |
+|  Statement execute SQL queries directly. and It will compile the query everytime.| prepared Statement is precompiled and faster and more secured.
+|  It will make performance slow. | It will not compile the queries everytime. It complie only one Time. |
