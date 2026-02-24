@@ -4,7 +4,7 @@
 
 ## 2. Why do we used JDBC ?
 
-- JDBC is  used it to enable communication between java application and databases.
+- JDBC is used it to enable communication between java application and databases.
 - It allows developer to `store`, `retrieve`, `update` and `delete` data from databases dynamically.
 
 ## 3. JDBC Architecture ?
@@ -55,3 +55,48 @@ The java application communiacte with the Database through JDBC Driver.
 | ---------------------- | ---------------- |
 |  Statement execute SQL queries directly. and It will compile the query everytime.| prepared Statement is precompiled and faster and more secured.
 |  It will make performance slow. | It will not compile the queries everytime. It complie only one Time. |
+
+## 11. What is result set ?
+
+- `Result set` holds the data returned from select query.
+- It allows navigation through database records row by row.
+
+## 12. What is executeQuery ?
+
+- `executeQuery` is a method which is used for select queries and returns a result-set object.
+
+## 13. What is executeUpdate ?
+
+- `ExecuteUpdate` is a method which is used it for `insert`, `update` and `delete` operation.
+
+## 14. What is transaction in JDBC ?
+
+- Transaction is a group of SQL operation executed as a single unit. Either all operation succeed or all failed.
+- It is used it for ensuring data consistency.
+
+## 15. How to manage transactions ?
+
+- By disabling Auto Commit and using `commit()` to save the changes or, `rollback()` to undo inCase of errors.
+
+## 16. What is Auto Commit ?
+
+- Auto commit mode that commit each SQL statement automatically. 
+- It's enabled by default.
+
+## 17. What is Rollback ?
+
+- Rollback is used it to undo the changes after error occurs.
+
+## 18. What is batch processing ?
+
+- Batch processing allows multiple `SQL queries/statement` to be `group` and `executed` together.
+
+## 19. What is callable Statement ?
+
+- Callable Statement is used to called `stored procedures` from Database. 
+- It supports `In` and `Out` parameters.
+
+## 20. What is JDBC URL ?
+
+- JDBC URL specifies `Database_location`, `port`, `Database_Name`.
+- It's need to establish the collection.
